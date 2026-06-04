@@ -1,207 +1,128 @@
 <div align="center">
 
-# 👋 Quoc Bao Labs
+# 👋 Hi, I'm Quoc Bao Labs
 
-### 🚀 AI Automation Builder · 📊 Trading Systems Developer · 🧠 Product-Oriented Technologist
+### 🚀 AI Automation Builder · Trading Systems Developer · Product Builder
 
-<p>
-  <img src="https://img.shields.io/badge/AI%20Automation-111827?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Trading%20Systems-0F172A?style=for-the-badge&logo=bitcoin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Product%20Builder-1F2937?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+I build practical software products that combine **AI automation**, **real-time systems**, **trading logic**, **desktop applications**, and **creator-focused tools**.
 
-I build intelligent software systems that combine **automation, market logic, AI assistance, and practical product design**.  
-My work focuses on transforming complex workflows into clear, reliable, and scalable tools.
+My work focuses on turning complex ideas into clear, usable, and scalable products — from AI assistants and Telegram bots to trading dashboards, automation workflows, and product interfaces.
+
+<br/>
+
+![AI Automation](https://img.shields.io/badge/AI%20Automation-111827?style=for-the-badge&logo=openai&logoColor=white)
+![Trading Systems](https://img.shields.io/badge/Trading%20Systems-0F172A?style=for-the-badge&logo=bitcoin&logoColor=white)
+![Product Builder](https://img.shields.io/badge/Product%20Builder-1F2937?style=for-the-badge&logo=github&logoColor=white)
+![Desktop Apps](https://img.shields.io/badge/Desktop%20Apps-111827?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
 
 ---
 
-## 👤 Executive Profile
+## 🧭 Executive Summary
 
-I am a product-focused builder working at the intersection of **AI agents, crypto trading systems, automation tools, and software product design**.
+I am a product-focused builder creating software systems that help people work faster, make better decisions, and reduce manual effort.
 
-My approach is simple: build systems that are not only technically functional, but also clear, disciplined, and usable in real-world environments. I care about clean architecture, risk control, execution reliability, and user experience.
+My projects are built around a simple principle: **technology should be useful, reliable, and easy to control**. I focus on clean workflows, strong risk control, automation logic, real-time monitoring, and user-friendly interfaces.
 
-I use AI as a strategic partner in development — not as a replacement for logic, discipline, or system design. My goal is to create tools that help people make faster decisions, reduce emotional mistakes, and operate with stronger structure.
-
----
-
-## 🏗️ What I Build
-
-### 📊 AI-Powered Trading Systems
-
-I design and develop trading bot architectures for crypto markets, with a strong focus on:
-
-- ⚡ **Binance Futures integration**
-- 🔌 **WebSocket market data**
-- 🔍 **Real-time coin scanning**
-- 🎯 **Entry, stop-loss, take-profit, and trailing-stop logic**
-- 🛡️ **Risk management and position control**
-- 🧾 **Strategy validation and trade explanation**
-- 🖥️ **Dashboard and desktop app workflows**
-
-The core idea is to separate **execution logic** from **AI analysis**, allowing the bot to remain rule-based, stable, and predictable while AI supports review, reporting, and optimization.
+I use AI as a strategic partner in development — not as a replacement for structure, discipline, or system design.
 
 ---
 
-### 🧩 Smart Money Concepts & ICT Strategy Logic
+## 🛠️ Project Portfolio
 
-I work with advanced trading concepts such as:
-
-- 💧 **Liquidity Sweep**
-- 🔄 **Market Structure Shift**
-- ⚖️ **Fair Value Gap**
-- 📈 **Break of Structure**
-- 🔁 **Change of Character**
-- 🧱 **Order Blocks**
-- 🎚️ **Equal Highs / Equal Lows**
-- 🕰️ **Multi-timeframe market structure**
-
-I have worked on converting TradingView-style indicator logic into backend-ready strategy engines, especially using **TypeScript** for server-side signal generation.
-
----
-
-### 📐 TradingView Indicator Translation
-
-I focus on translating visual indicator logic into backend systems that can be used by trading bots. This includes:
-
-- 🧠 Reading Pine Script logic
-- 🔧 Rebuilding indicator rules in TypeScript
-- 🕯️ Matching candle timing and closed-candle behavior
-- 🎯 Reducing signal deviation from TradingView
-- 📤 Preparing clean outputs for bot execution
-
-Accuracy is a priority because even a small logic mismatch can create wrong trading decisions.
+| Area | Project Type | What It Does |
+|---|---|---|
+| 🤖 **AI Automation** | AI assistants, agent workflows, automation tools | Builds systems that help analyze data, generate ideas, review code, summarize logs, and support decision-making. |
+| 📈 **Trading Systems** | Crypto trading bots, Binance tools, strategy engines | Creates rule-based trading systems with scanning, entry logic, SL/TP, trailing stop, risk control, and real-time alerts. |
+| 🖥️ **Desktop Applications** | Local desktop tools and control panels | Builds desktop-first applications for users who want software running directly on their computer instead of relying only on web apps. |
+| 📊 **Dashboards** | Trading dashboards, monitoring panels, admin tools | Designs clear dashboards for system control, live status, logs, alerts, and decision support. |
+| 💬 **Telegram Bots** | AI reply bots, event bots, group automation | Creates Telegram bots for automation, auto-reply, event interaction, user control, and community engagement. |
+| 🧠 **AI Agent Workflows** | Claude, Codex, MCP, prompt systems | Develops structured AI workflows using context, commands, skills, and review processes to improve software development. |
+| 📺 **Video & Creative Automation** | Script, content, and editing workflow tools | Explores tools that help automate video planning, scripting, content workflows, and creative production. |
+| 🔄 **TradingView Logic Conversion** | Pine Script to TypeScript strategy logic | Converts TradingView indicator logic into application-ready strategy modules for analysis and automation. |
+| 🌐 **Web & dApp Concepts** | Product interfaces and decentralized app ideas | Experiments with product interfaces, web-based tools, and early-stage dApp concepts. |
 
 ---
 
-### 🤖 AI Agent & Automation Workflows
+## ⚙️ Core Skills & Technologies
 
-I study and build workflows around AI agents, coding assistants, and automation systems. My interests include:
+<div align="center">
 
-- 🧑‍💻 Claude Code workflows
-- 🧬 Codex-assisted development
-- 🔗 MCP-based tool integration
-- 🛠️ AI agent skills and commands
-- 👥 Multi-agent task structures
-- 🖥️ Local automation tools
-- ✅ AI-assisted project planning and code review
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Binance](https://img.shields.io/badge/Binance-F0B90B?style=for-the-badge&logo=binance&logoColor=black)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AI](https://img.shields.io/badge/AI%20Systems-111827?style=for-the-badge&logo=openai&logoColor=white)
 
-I prefer practical agent structures that include clear **Context**, strong **Harness**, and well-defined execution rules.
-
----
-
-### 💬 Telegram & AI Automation Bots
-
-I have worked on Telegram automation concepts involving:
-
-- 🤖 AI auto-reply bots
-- 👥 Group-based reply modes
-- 🔐 Whitelist control
-- 🧠 Message buffering and context handling
-- 🚦 Queue and rate-limit management
-- 🎛️ Dashboard-based bot control
-- 🌐 Multi-provider AI support
-
-The goal is to create automation that feels intelligent, controlled, and safe to operate.
+</div>
 
 ---
 
-### 🖥️ Dashboard, Desktop App & Product UI
+## 🧩 What I Build
 
-I care about building tools that are not only powerful but also easy to control. My UI and product interests include:
+### 🤖 AI-Powered Tools
+I build AI-assisted tools that support planning, analysis, automation, code review, workflow design, and structured decision-making.
 
-- 📊 Trading dashboards
-- 🖥️ Desktop applications
-- 🌌 Dark/cyber interface design
-- 🎛️ Clear control panels
-- 📡 Real-time logs and alerts
-- 🟢 System status monitoring
-- 💼 Professional product presentation
+### 📈 Trading & Market Systems
+I design trading-related systems with a focus on risk control, automation, real-time data, rule-based execution, and clear monitoring.
 
-I believe good software should make complex systems feel simple.
+### 💬 Telegram & Community Automation
+I create Telegram bots for auto-reply, group interaction, event systems, user management, and AI-powered communication.
 
----
+### 🖥️ Desktop & Dashboard Products
+I build clean interfaces for controlling systems, viewing logs, monitoring status, and managing automation workflows.
 
-## 🧰 Technology Focus
-
-| Area | Tools & Technologies |
-|---|---|
-| ⚙️ Backend | Go, TypeScript, Node.js, Python |
-| 📊 Trading | Binance API, WebSocket, TradingView, Pine Script concepts |
-| 🧠 AI | Claude, OpenAI, Gemini, AI agents, MCP, prompt systems |
-| 🎨 Frontend | React, Vite, dashboard UI, desktop app concepts |
-| 🤖 Automation | Telegram bots, workflow automation, local tools |
-| 🏛️ Architecture | Strategy engines, risk modules, execution layers, agent workflows |
+### 🎬 Creative Automation
+I explore tools that support content creation, video planning, script generation, and editing workflows for modern creators.
 
 ---
 
-## 🧭 Core Principles
+## 🧠 My Product Philosophy
 
-### 🛡️ Discipline Before Automation
+> Build systems that are clear, disciplined, reliable, and useful in real life.
 
-Automation is only valuable when the logic is clear. I focus on rule-based systems, risk control, and transparent decision-making.
+I believe strong products are not only about features. They need structure, safety, usability, and long-term maintainability.
 
-### 🧠 AI as a Strategic Layer
+My focus is on:
 
-AI should support analysis, explanation, reporting, and development — while critical execution remains controlled by deterministic rules.
-
-### 💎 Product Thinking
-
-A good tool must be reliable, understandable, and practical. I aim to build systems that can be used, improved, and scaled.
-
-### 🧱 Clean Structure
-
-Every project should have a clear architecture: scanner, strategy, risk, execution, logging, UI, and AI support should be separated properly.
+- ✅ Practical automation
+- ✅ Clean system design
+- ✅ Reliable execution
+- ✅ Clear user control
+- ✅ Real-time monitoring
+- ✅ Risk-aware decision-making
+- ✅ Product experience, not just code
 
 ---
 
-## 🎯 Current Direction
+## 🚀 Current Focus
 
-I am currently focused on building a professional crypto trading system with:
-
-- ⚙️ A Go-based core engine
-- 📡 Real-time market scanning
-- 🛡️ Strong risk management
-- 🖥️ Desktop control interface
-- 📐 TradingView-inspired strategy logic
-- 🧠 AI-assisted analysis and reporting
-
-The long-term vision is to create a disciplined trading technology stack where automation, AI, and product design work together.
+- Building AI-powered trading and automation tools
+- Developing desktop-first applications
+- Improving bot architecture and risk control
+- Creating structured AI agent workflows
+- Turning ideas into real usable products
 
 ---
 
-## 🗂️ Selected Project Themes
+## 📌 Profile
 
-- 🤖 AI-powered crypto trading bot
-- 🧩 Smart Money Concepts strategy engine
-- 📐 TradingView indicator logic conversion
-- 📡 Binance WebSocket trading infrastructure
-- 💬 Telegram AI automation bot
-- 🧑‍💻 Claude/Codex development workflow
-- 🛠️ AI agent skill and command systems
-- 📊 Dashboard and desktop trading tools
-- 🎬 Video and creative automation tools
-
----
-
-## 💼 Professional Statement
-
-I build with the mindset of a founder: **clear vision, strong execution, and continuous improvement**.
-
-My mission is to turn complex ideas into intelligent tools that are practical, scalable, and useful in real-world conditions.
+```txt
+Name: Quoc Bao Labs
+Focus: AI Automation · Trading Systems · Product Building
+Mission: Build practical tools that help people work smarter and make better decisions.
+```
 
 ---
 
 <div align="center">
 
-### 🚀 Building intelligent systems for trading, automation, and AI-powered productivity.
-
-<p>
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-Trading%20Systems-success?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-Automation-black?style=flat-square" />
-</p>
+### ✨ Building intelligent tools for trading, automation, and real-world productivity.
 
 </div>
