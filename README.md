@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Bảo Lion
+# 👋 Quoc Bao Labs
 
 ### 🚀 AI Automation Builder · 📊 Trading Systems Developer · 🧠 Product-Oriented Technologist
 
